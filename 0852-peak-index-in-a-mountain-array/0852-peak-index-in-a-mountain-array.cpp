@@ -12,7 +12,7 @@ public:
                 low=mid+1;
             }
             else{
-                res=mid; //dukan ko yaad rakho
+                res=mid; //answer ko yaad rakho
                 high=mid-1;
             }
         }
