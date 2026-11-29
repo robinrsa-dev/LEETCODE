@@ -64,6 +64,7 @@ This is my leetcode repo!!!
 | [0136-single-number](https://github.com/robinrsa-dev/LEETCODE/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/robinrsa-dev/LEETCODE/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/robinrsa-dev/LEETCODE/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/robinrsa-dev/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1207-unique-number-of-occurrences](https://github.com/robinrsa-dev/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/robinrsa-dev/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Binary Search
@@ -74,6 +75,7 @@ This is my leetcode repo!!!
 | [0069-sqrtx](https://github.com/robinrsa-dev/LEETCODE/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/robinrsa-dev/LEETCODE/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/robinrsa-dev/LEETCODE/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/robinrsa-dev/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Newton's Method
 |  |
 | ------- |
@@ -120,4 +122,8 @@ This is my leetcode repo!!!
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/robinrsa-dev/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/robinrsa-dev/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
