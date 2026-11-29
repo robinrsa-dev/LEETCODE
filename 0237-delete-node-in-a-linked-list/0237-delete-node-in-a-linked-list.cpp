@@ -12,9 +12,10 @@ public:
     if(node==nullptr || node->next==nullptr){
         return;
     }
-    ListNode* nextNode = node->next;
-    node->val = nextNode->val;
-    node->next = nextNode->next;
-    delete nextNode;
+    ListNode* front= node->next;
+    node->val=front->val;
+    node->next=front->next;
+    delete front;
+    
     }
 };
