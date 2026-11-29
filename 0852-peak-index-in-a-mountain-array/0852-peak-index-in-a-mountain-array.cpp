@@ -8,11 +8,11 @@ public:
         while(low<=high){
             int mid=(high+low)/2;
             
-            if(arr[mid]<arr[mid+1]){
+            if(arr[mid]<arr[mid+1]){//chadhai
                 low=mid+1;
             }
             else{
-                res=mid; //answer ko yaad rakho
+                res=mid; //answer ko yaad rakho(dhalan haiii)
                 high=mid-1;
             }
         }
