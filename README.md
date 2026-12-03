@@ -68,6 +68,7 @@ This is my leetcode repo!!!
 | [0268-missing-number](https://github.com/robinrsa-dev/LEETCODE/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/robinrsa-dev/LEETCODE/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/robinrsa-dev/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0867-transpose-matrix](https://github.com/robinrsa-dev/LEETCODE/tree/master/0867-transpose-matrix) |
 | [1207-unique-number-of-occurrences](https://github.com/robinrsa-dev/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/robinrsa-dev/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Binary Search
@@ -133,4 +134,12 @@ This is my leetcode repo!!!
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/robinrsa-dev/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/robinrsa-dev/LEETCODE/tree/master/0867-transpose-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/robinrsa-dev/LEETCODE/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
