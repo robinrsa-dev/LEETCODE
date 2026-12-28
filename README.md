@@ -13,6 +13,7 @@ This is my leetcode repo!!!
 | [0409-longest-palindrome](https://github.com/robinrsa-dev/LEETCODE/tree/master/0409-longest-palindrome) |
 | [1189-maximum-number-of-balloons](https://github.com/robinrsa-dev/LEETCODE/tree/master/1189-maximum-number-of-balloons) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/robinrsa-dev/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3894-traffic-signal-color](https://github.com/robinrsa-dev/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -32,6 +33,7 @@ This is my leetcode repo!!!
 | [0268-missing-number](https://github.com/robinrsa-dev/LEETCODE/tree/master/0268-missing-number) |
 | [2235-add-two-integers](https://github.com/robinrsa-dev/LEETCODE/tree/master/2235-add-two-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/robinrsa-dev/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/robinrsa-dev/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -142,4 +144,5 @@ This is my leetcode repo!!!
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/robinrsa-dev/LEETCODE/tree/master/0867-transpose-matrix) |
+| [3894-traffic-signal-color](https://github.com/robinrsa-dev/LEETCODE/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
