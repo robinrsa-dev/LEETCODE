@@ -71,6 +71,7 @@ This is my leetcode repo!!!
 | [0704-binary-search](https://github.com/robinrsa-dev/LEETCODE/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/robinrsa-dev/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/robinrsa-dev/LEETCODE/tree/master/0867-transpose-matrix) |
+| [1051-height-checker](https://github.com/robinrsa-dev/LEETCODE/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/robinrsa-dev/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/robinrsa-dev/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Binary Search
@@ -111,6 +112,7 @@ This is my leetcode repo!!!
 | ------- |
 | [0242-valid-anagram](https://github.com/robinrsa-dev/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/robinrsa-dev/LEETCODE/tree/master/0268-missing-number) |
+| [1051-height-checker](https://github.com/robinrsa-dev/LEETCODE/tree/master/1051-height-checker) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -153,4 +155,12 @@ This is my leetcode repo!!!
 | ------- |
 | [0867-transpose-matrix](https://github.com/robinrsa-dev/LEETCODE/tree/master/0867-transpose-matrix) |
 | [3894-traffic-signal-color](https://github.com/robinrsa-dev/LEETCODE/tree/master/3894-traffic-signal-color) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/robinrsa-dev/LEETCODE/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/robinrsa-dev/LEETCODE/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
